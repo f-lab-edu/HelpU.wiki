@@ -59,7 +59,7 @@
     - 배송 시작 3일 전까지 식단의 상품을 수정할 수 있고 결제 차액이 발생 시, 환불이나 결제를 할 수 있게 한다
     - 배송 시작 3일 전까지 배송 미루기 기능을 사용할 수 있고 3회까지 가능하다
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f9435933-9cb9-46c1-91a9-adfaa85a18c8/Untitled.png)
+    ![Untitled](https://www.notion.so/geol2/fe410ae238a44e2dbd4d257862318901?pvs=4#9a1f41175f7544ab9d83f67463336613)
     
 
 ### 구독 관리
