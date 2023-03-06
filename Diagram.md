@@ -1,1 +1,0 @@
-![HelpU DB Diagram drawio](https://user-images.githubusercontent.com/20119461/223128443-2a3831f5-6397-41f0-9dab-b1a7b45ea8c8.png)
