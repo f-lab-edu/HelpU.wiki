@@ -5,3 +5,5 @@
 [기능정리](https://github.com/f-lab-edu/HelpU/wiki/%EA%B8%B0%EB%8A%A5-%EC%A0%95%EB%A6%AC)
 
 [UseCase](https://github.com/f-lab-edu/HelpU/wiki/UseCase)
+
+[Diagram](https://github.com/f-lab-edu/HelpU/wiki/Diagram)
